@@ -1,0 +1,8 @@
+../Core/Inc/telemetry.h:31:23:get32	1
+../Core/Inc/telemetry.h:48:19:unpackTelemetry	5
+../Core/Src/main.c:33:13:handle_rx	6
+../Core/Src/main.c:69:5:main	3
+../Core/Src/main.c:107:6:SystemClock_Config	3
+../Core/Src/main.c:134:13:MX_SPI1_Init	2
+../Core/Src/main.c:151:13:MX_GPIO_Init	1
+../Core/Src/main.c:177:6:Error_Handler	1
